@@ -1,5 +1,4 @@
-Bienvenido a la Wiki de Programación Avanzada 2016-2.
-
+Bienvenido a la Wiki de Programación Avanzada 2017-1
 ### Guías
 
 - [Introducción al curso](./Introducci%C3%B3n-al-curso)
