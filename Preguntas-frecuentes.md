@@ -7,13 +7,11 @@
 
 * **¿Qué pasa si falto a una actividad? ¿La puedo recuperar?**
 
-En ningún caso. Para el cálculo de la nota de actividades no se considera la peor nota. Esta nota que se borra es para cubrir los posibles imprevistos que tengan los alumnos.
-
+En ningún caso. Para el cálculo de la nota de actividades no se considera las dos peores notas. Estas notas son para cubrir los posibles imprevistos que tengan los alumnos.
 
 * **No quiero trabajar con mi compañero en la actividad, o él no quiere trabajar conmigo ¿Podemos hacerla en forma individual?**
 
 No.
-
 
 * **Me estoy quedando sin batería y mi cargador no alcanza el enchufe, ¿Puedo cambiarme de puesto?**
 
@@ -22,8 +20,7 @@ Si, pero debes avisar a algún ayudante. Si estás con pareja también deberá c
 
 * **Mi computador se murió y llevará un par de semanas arreglarlo, ¿Qué hago?**
 
-Debes mandar un correo al coordinador del curso para evaluar tu caso (bamavrakis@uc.cl). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
-
+Debes completar el (formulario de contacto)[https://iic2233.github.io/contacto/]. Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
 
 * **Se me olvidó traer mi computador, ¿Puedo trabajar con algún compañero en la actividad?**
 
@@ -69,4 +66,4 @@ Debes mandar a recorregir en el plazo dado para ello.
 
 * **Mi caso no aparece descrito acá**
 
-Envía un correo al coordinador del curso explicando su caso (bamavrakis@uc.cl). 
+Envía tu duda a través del (formulario de contacto)[https://iic2233.github.io/contacto/]
