@@ -71,6 +71,6 @@ Se recomienda recurrir a esta instancia sólo cuando sea estrictamente necesario
 
 La página de [issues](../issues) se utilizará como foro para preguntas. Si la pregunta es de contenido es muy probable que te conteste un docencio, mientras que si es de una tarea es probable que te conteste un tareo.
 
-**Envía un mail a un ayudante sólo este te lo indique**. La gracia del foro es que tus compañeros también se benefician de las dudas, y tienes una respuesta más rápido.
+**Envía un mail a un ayudante sólo cuando este te lo indique**. La gracia del foro es que tus compañeros también se benefician de las dudas, y tienes una respuesta más rápido.
 
 Es importante que sigas las normas del foro. Para más detalles visita la [guía del foro](../wiki/Gu%C3%ADa-del-Foro)
