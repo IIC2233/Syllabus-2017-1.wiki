@@ -20,7 +20,7 @@ Si, pero debes avisar a algún ayudante. Si estás con pareja también deberá c
 
 * **Mi computador se murió y llevará un par de semanas arreglarlo, ¿Qué hago?**
 
-Debes completar el (formulario de contacto)[https://iic2233.github.io/contacto/]. Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
+Debes completar el [formulario de contacto](https://iic2233.github.io/contacto/). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
 
 * **Se me olvidó traer mi computador, ¿Puedo trabajar con algún compañero en la actividad?**
 
@@ -66,4 +66,4 @@ Debes mandar a recorregir en el plazo dado para ello.
 
 * **Mi caso no aparece descrito acá**
 
-Envía tu duda a través del (formulario de contacto)[https://iic2233.github.io/contacto/]
+Envía tu duda a través del [formulario de contacto](https://iic2233.github.io/contacto/)
