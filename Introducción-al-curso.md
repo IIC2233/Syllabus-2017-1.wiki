@@ -21,7 +21,7 @@ Los ayudantes tienen una estructura organizativa que permiten que este curso fun
 - **Docencia:** Se preocupan de revisar las evaluaciones escritas y las actividades del curso, de las ayudantías y del material de apoyo extra al material de clases.
 - **Tareas:** Se preocupan de crear y revisar las tareas del curso.
 
-Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de docencia los encargados son Ivania Donoso ([@indonoso](https://github.com/indonoso)) y Antonio Ossa ([@aaossa](https://github.com/aaossa)), mientras que para el área de tareas son Florencia Barrios ([@flobarrios](https://github.com/flobarrios)) y Matías Jünemann ([@mjjunemann](https://github.com/mjjunemann)). En ambas áreas cada encargado tiene las mismas responsabilidades.
+Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de docencia los encargados son Andrés Fernandez ([@andresfdezc](https://github.com/andresfdezc)) y Florencia Valladares ([@fvr1](https://github.com/fvr1)), mientras que para el área de tareas son Florencia Barrios ([@flobarrios](https://github.com/flobarrios)) y Rodolfo Palma ([@rpalmaotero](https://github.com/rpalmaotero)). En ambas áreas cada encargado tiene las mismas responsabilidades.
 
 Además existen un coordinador general, Bastián Mavrakis ([@bamavrakis](https://github.com/bamavrakis)). Sus responsabilidades van desde las *políticas* del curso y del contacto con los profesores hasta coordinar la operación del curso.
 
