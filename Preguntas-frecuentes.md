@@ -22,7 +22,7 @@ Si, pero debes avisar a algún ayudante. Si estás con pareja también deberá c
 
 * **Mi computador se murió y llevará un par de semanas arreglarlo, ¿Qué hago?**
 
-Debes mandar un correo al coordinador del curso para evaluar tu caso (su correo aparece en el [README](../blob/master/README.md) de este repositorio). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
+Debes mandar un correo al coordinador del curso para evaluar tu caso (bamavrakis@uc.cl). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
 
 
 * **Se me olvidó traer mi computador, ¿Puedo trabajar con algún compañero en la actividad?**
@@ -69,4 +69,4 @@ Debes mandar a recorregir en el plazo dado para ello.
 
 * **Mi caso no aparece descrito acá**
 
-Envía un correo al coordinador del curso explicando su caso. El correo está en el [README](../blob/master/README.md) de este repositorio.
+Envía un correo al coordinador del curso explicando su caso (bamavrakis@uc.cl). 
