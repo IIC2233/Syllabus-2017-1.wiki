@@ -27,7 +27,7 @@ Además existen un coordinador general, Bastián Mavrakis ([@bamavrakis](https:/
 
 ### Modalidad de las clases
 
-Este curso sigue la modalidad de *"Flipped Classroom"*. En la práctica esto significa que cada estudiante deberá estudiar los contenidos antes de las clases y en las cátedras se tienen actividades donde se resuelven dudas con los ayudantes y el profesor. También podrían haber **controles sorpresa** sobre la materia o lecturas anexas.
+Este curso sigue la modalidad de *"Flipped Classroom"*. En la práctica esto significa que cada estudiante deberá estudiar los contenidos antes de las clases y en las cátedras se tienen actividades donde se resuelven dudas con los ayudantes y el profesor. También habrán controles sobre la materia o lecturas anexas.
 
 Antes de cada clase se publicará una lista de alumnos con puestos designados y grupos armados de hasta dos personas. Cada estudiante deberá trabajar en el puesto que se le designó y con la pareja que se indicó, sin posibilidad de armar o deshacer parejas. Sólo se podrán deshacer parejas si una de las partes no asiste a clases.
 
@@ -51,9 +51,9 @@ Poco después del término del plazo de entrega verás una issue en tu repositor
 
 Cuando se publiquen las notas, verás un post adicional en esa issue indicando tu nota desglosada según pauta con algunos comentarios. Además se entregará un medio de recorrección.
 
-Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo, medio y forma indicada en su momento ya que no se aceptarán reclamos posteriores.
+Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Estas se realizan a través de (este formulario)[https://iic2233.github.io/recorreccion/]. Tienes que recorregir en el plazo y forma indicada en su momento ya que no se aceptarán reclamos posteriores.
 
-Si recorregiste la respuesta estará nuevamente en la misma issue cuando esté lista.
+La respuesta a la recorrección estará nuevamente en la misma issue cuando esté lista.
 
 Controles y Examen Final
 
@@ -63,12 +63,7 @@ Si detectas algún problema, incluso si es de tipo administrativo, deberás hace
 
 #### Apelación a recorrecciones
 
-Se podrá apelar al resultado de una recorrección hasta 3 días después de la publicación de los resultados.
-
-Si es de actividades deberá mandar un mail al coordinador del curso con su caso.
-Si es de tareas deberá mandar un mail a los jefes de tareas con copia al coordinador del curso con su caso.
-Si es una evaluación escrita deberá mandar un mail a los jefes de docencia con copia al coordinador del curso con su caso.
-El resultado de esta instancia es inapelable.
+Se podrá apelar al resultado de una recorrección hasta 3 días después de la publicación de los resultados. Esta apelación se realiza a través del formulario de recorrección. El resultado de esta instancia es inapelable.
 
 Se recomienda recurrir a esta instancia sólo cuando sea estrictamente necesario, pues los jefes demorarán en procesar su solicitud y probablemente la corrección sea un poco más estricta.
 
@@ -76,6 +71,6 @@ Se recomienda recurrir a esta instancia sólo cuando sea estrictamente necesario
 
 La página de [issues](../issues) se utilizará como foro para preguntas. Si la pregunta es de contenido es muy probable que te conteste un docencio, mientras que si es de una tarea es probable que te conteste un tareo.
 
-**Envía un mail a un ayudante sólo cuando se trate de algo muy particular y este te lo indique**. La gracia del foro es que tus compañeros también se benefician de las dudas, y tienes una respuesta más rápido.
+**Envía un mail a un ayudante sólo este te lo indique**. La gracia del foro es que tus compañeros también se benefician de las dudas, y tienes una respuesta más rápido.
 
 Es importante que sigas las normas del foro. Para más detalles visita la [guía del foro](../wiki/Gu%C3%ADa-del-Foro)
