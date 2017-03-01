@@ -45,7 +45,7 @@ En este curso usamos **`git`** para todas las entregas, excepto la primera activ
 
 Esto depende del tipo de evaluación:
 
-AC's y Tareas
+#### AC's y Tareas
 
 Poco después del término del plazo de entrega verás una issue en tu repositorio privado indicando qué commit es el que se revisará para esa entrega. No la borres ni la cierres.
 
@@ -55,7 +55,7 @@ Si detectas algún problema, incluso si es de tipo administrativo, deberás hace
 
 La respuesta a la recorrección estará nuevamente en la misma issue cuando esté lista.
 
-Controles y Examen Final
+#### Controles y Examen Final
 
 Se publicarán las notas junto con un medio para recorregir.
 
