@@ -51,7 +51,7 @@ Poco después del término del plazo de entrega verás una issue en tu repositor
 
 Cuando se publiquen las notas, verás un post adicional en esa issue indicando tu nota desglosada según pauta con algunos comentarios. Además se entregará un medio de recorrección.
 
-Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Estas se realizan a través de (este formulario)[https://iic2233.github.io/recorreccion/]. Tienes que recorregir en el plazo y forma indicada en su momento ya que no se aceptarán reclamos posteriores.
+Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Estas se realizan a través de [este formulario](https://iic2233.github.io/recorreccion/). Tienes que recorregir en el plazo y forma indicada en su momento ya que no se aceptarán reclamos posteriores.
 
 La respuesta a la recorrección estará nuevamente en la misma issue cuando esté lista.
 
