@@ -101,29 +101,27 @@ pip3 install --upgrade numpy
 pip3 install --upgrade matplotlib
 ```
 
-## [PyQt4](http://pyqt.sourceforge.net/Docs/PyQt4/)
+## [PyQt5](http://pyqt.sourceforge.net/Docs/PyQt5/)
 
 Llegado el momento, te pediremos usar y desarrollar interfaces gráficas, para lo que usaremos esta librería.
 
 ## Windows
 
-Para instalar PyQt4 en Windows ve a [esta sección de esta página](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyqt4) y descarga la versión que necesitas. Como estamos trabajando en Python 3.5 necesitarás `PyQt4-4.11.4-cp35-none-win32.whl
-` (32 bits) o `PyQt4-4.11.4-cp35-none-win_amd64.whl` (64 bits). Una vez que descargues completamente el archivo usa `pip install` sobre la ruta al archivo que acabas de descargar:
+Puedes usar `pip` para instalar PyQt5 en Windows.
 
 ```
-pip install C:/.../PyQt4-4.11.4-cp35-none-win_amd64.whl
+pip3 install pyqt5
 ```
-
 
 ## Linux
 
 * Si tienes una distribución Debian-Like
 ```
-sudo apt-get install python3-pyqt4
+sudo apt-get install python3-pyqt5
 ```
 * Si tienes una distribución Arch-Like
 ```
-sudo pacman -S python-pyqt4
+sudo pacman -S python-pyqt5
 ```
 
 ## Mac OSX
@@ -131,13 +129,13 @@ sudo pacman -S python-pyqt4
 Brew nos dará una mano (el archivo es pesado y toma un tiempo en instalarse):
 
 ```
-brew install pyqt --with-python3
+brew install pyqt5 --with-python3
 ```
 
-## Configuración de PyQt4
+## Configuración de PyQt5
 
 Solo tenemos que revisar que podamos importarlo para verificar que se instaló correctamente:
 
 ```python
-import PyQt4
+import PyQt5
 ```
